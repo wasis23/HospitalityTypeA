@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Griya Oasis | Homestay &amp; Villa Eksklusif Terbaik di Pusat Solo</title>
+  <meta name="description" content="Menginap nyaman di Griya Oasis Homestay &amp; Villa Solo. Desain modern tropical, fasilitas lengkap (AC, WiFi, Pool, Parkir Luas), sewa harian/bulanan di pusat kota. Booking langsung tanpa komisi OTA.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://griyaoasis.vercel.app">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Griya Oasis | Homestay &amp; Villa Eksklusif Solo">
+  <meta property="og:description" content="Menginap nyaman dengan desain modern tropical. AC, WiFi, Pool, Parkir Luas. Harian &amp; Bulanan.">
+  <meta property="og:image" content="assets/images/hero_villa.png">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Griya Oasis | Homestay &amp; Villa Eksklusif Solo">
+  <meta property="twitter:description" content="Menginap nyaman dengan desain modern tropical. AC, WiFi, Pool, Parkir Luas. Harian &amp; Bulanan.">
+  <meta property="twitter:image" content="assets/images/hero_villa.png">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              300: '#86efac',
+              400: '#4ade80',
+              500: '#10b981', /* emerald-500 */
+              600: '#059669', /* emerald-600 */
+              700: '#047857', /* emerald-700 */
+              800: '#065f46', /* emerald-800 */
+              900: '#064e3b', /* emerald-900 */
+            },
+            accent: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              200: '#fde68a',
+              300: '#fcd34d',
+              400: '#fbbf24',
+              500: '#f59e0b', /* amber-500 */
+              600: '#d97706', /* amber-600 */
+              700: '#b45309', /* amber-700 */
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Outfit"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased selection:bg-primary-700 selection:text-white">
+
+  <!-- ================= SECTION 1: HEADER & NAVBAR ================= -->
+  <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-emerald-950/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#" class="flex items-center space-x-2.5 group">
+          <div class="w-10 h-10 rounded-xl bg-accent-500 flex items-center justify-center text-emerald-950 shadow-lg shadow-accent-500/20 group-hover:scale-105 transition-transform duration-300">
+            <!-- Leaf SVG -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 stroke-[2]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <span class="text-xl font-extrabold tracking-tight text-white">Griya<span class="text-accent-400">Oasis</span></span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center space-x-8">
+          <a href="#fasilitas" class="nav-link text-sm font-semibold text-gray-300 hover:text-white transition-colors duration-200">Fasilitas</a>
+          <a href="#kamar" class="nav-link text-sm font-semibold text-gray-300 hover:text-white transition-colors duration-200">Pilihan Kamar</a>
+          <a href="#keuntungan" class="nav-link text-sm font-semibold text-gray-300 hover:text-white transition-colors duration-200">Direct Booking</a>
+          <a href="#faq" class="nav-link text-sm font-semibold text-gray-300 hover:text-white transition-colors duration-200">Aturan &amp; FAQ</a>
+          <a href="#lokasi" class="nav-link text-sm font-semibold text-gray-300 hover:text-white transition-colors duration-200">Lokasi</a>
+        </nav>
+
+        <!-- CTA & Hamburger -->
+        <div class="flex items-center space-x-4">
+          <!-- CTA Button Desktop -->
+          <a href="#" id="cta-navbar" data-wa-message="Halo Admin Griya Oasis, saya ingin menanyakan info ketersediaan homestay." class="hidden lg:inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-bold text-emerald-950 bg-accent-400 hover:bg-accent-500 active:scale-95 transition-all duration-200 shadow-lg shadow-accent-400/20">
+            Hubungi Admin
+          </a>
+          
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" type="button" class="md:hidden inline-flex items-center justify-center p-2 rounded-xl text-gray-300 hover:text-white hover:bg-white/5 focus:outline-none transition-colors duration-200" aria-label="Toggle Mobile Menu">
+            <!-- Menu Hamburger SVG -->
+            <svg id="menu-icon-open" class="h-6 w-6 block" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <!-- Close SVG -->
+            <svg id="menu-icon-close" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Overlay Menu -->
+    <div id="mobile-menu" class="hidden md:hidden fixed inset-x-0 top-20 bg-emerald-950 border-b border-white/10 shadow-2xl z-40 transition-all duration-300">
+      <div class="px-4 pt-4 pb-6 space-y-3">
+        <a href="#fasilitas" class="block px-4 py-3 rounded-xl text-base font-semibold text-gray-300 hover:text-white hover:bg-white/5 transition-colors">Fasilitas</a>
+        <a href="#kamar" class="block px-4 py-3 rounded-xl text-base font-semibold text-gray-300 hover:text-white hover:bg-white/5 transition-colors">Pilihan Kamar</a>
+        <a href="#keuntungan" class="block px-4 py-3 rounded-xl text-base font-semibold text-gray-300 hover:text-white hover:bg-white/5 transition-colors">Direct Booking</a>
+        <a href="#faq" class="block px-4 py-3 rounded-xl text-base font-semibold text-gray-300 hover:text-white hover:bg-white/5 transition-colors">Aturan &amp; FAQ</a>
+        <a href="#lokasi" class="block px-4 py-3 rounded-xl text-base font-semibold text-gray-300 hover:text-white hover:bg-white/5 transition-colors">Lokasi</a>
+        <div class="pt-4 border-t border-white/10 px-4">
+          <a href="#" data-wa-message="Halo Admin Griya Oasis, saya ingin menanyakan info ketersediaan homestay." class="w-full flex items-center justify-center py-3 rounded-xl text-base font-bold text-emerald-950 bg-accent-400 hover:bg-accent-500 shadow-lg shadow-accent-400/20">
+            Hubungi Admin
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ================= SECTION 2: HERO SECTION ================= -->
+  <section class="relative bg-emerald-950 pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
+    <!-- Abstract Gradient Background Glows -->
+    <div class="absolute top-0 left-1/4 -translate-x-1/2 w-80 h-80 bg-accent-500/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-10 right-1/4 translate-x-1/2 w-96 h-96 bg-primary-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <!-- Left Text Content & Booking Form -->
+        <div class="lg:col-span-7 text-center lg:text-left space-y-6 animate-slide-up">
+          <!-- Active Green Pulse Tagline Badge -->
+          <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 shadow-inner">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-accent-500"></span>
+            </span>
+            <span class="text-xs font-semibold tracking-wider text-accent-400 uppercase">Resort &amp; Homestay Premium</span>
+          </div>
+
+          <!-- Main H1 Title -->
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight">
+            Menginap Nyaman &amp;<br class="hidden sm:inline">
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-accent-300 to-accent-500">Tenang di Pusat Solo</span>
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="text-base sm:text-lg text-emerald-100 max-w-xl mx-auto lg:mx-0 font-medium">
+            Nikmati kehangatan rumah sendiri dengan konsep modern tropical villa yang asri. Pilihan sewa kamar harian &amp; bulanan strategis hanya 5 menit ke stasiun.
+          </p>
+
+          <!-- Date Picker Form Widget -->
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl shadow-xl max-w-xl mx-auto lg:mx-0 text-left">
+            <h3 class="text-white font-bold text-sm mb-4 uppercase tracking-wider text-accent-300">Cek Ketersediaan Tanggal</h3>
+            <form class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label for="checkin-date" class="block text-xs font-semibold text-gray-300 mb-1.5">Tanggal Check-In</label>
+                <input type="date" id="checkin-date" class="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-accent-400 focus:bg-emerald-900 transition-colors" required>
+              </div>
+              <div>
+                <label for="checkout-date" class="block text-xs font-semibold text-gray-300 mb-1.5">Tanggal Check-Out</label>
+                <input type="date" id="checkout-date" class="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-accent-400 focus:bg-emerald-900 transition-colors" required>
+              </div>
+              <div>
+                <label for="guest-count" class="block text-xs font-semibold text-gray-300 mb-1.5">Jumlah Tamu</label>
+                <select id="guest-count" class="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-accent-400 focus:bg-emerald-900 transition-colors">
+                  <option value="1" class="text-emerald-950">1 Orang</option>
+                  <option value="2" class="text-emerald-950">2 Orang</option>
+                  <option value="3" class="text-emerald-950">3 Orang</option>
+                  <option value="4" class="text-emerald-950">4 Orang</option>
+                  <option value="5+" class="text-emerald-950">5+ Orang</option>
+                </select>
+              </div>
+              <div class="sm:col-span-3">
+                <button type="submit" id="btn-check-kamar" class="w-full flex items-center justify-center py-3.5 rounded-xl text-base font-bold text-emerald-950 bg-accent-400 hover:bg-accent-500 transition-colors active:scale-[0.99]">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  Cek Ketersediaan Kamar via WA
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="pt-6 sm:pt-8 border-t border-white/10 flex flex-wrap justify-center lg:justify-start gap-y-4 gap-x-8 text-sm text-emerald-200">
+            <div class="flex items-center space-x-2">
+              <span class="text-accent-400 font-extrabold text-lg">1.200+</span>
+              <span class="font-medium text-xs tracking-wide uppercase text-emerald-300">Tamu Terlayani</span>
+            </div>
+            <div class="flex items-center space-x-2">
+              <div class="flex text-accent-400">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <span class="text-white font-bold">4.8/5.0</span>
+              <span class="font-medium text-xs tracking-wide uppercase text-emerald-300">Ulasan Google</span>
+            </div>
+            <div class="flex items-center space-x-2">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4.5 w-4.5 text-accent-400 animate-pulse" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+              <span class="text-white font-bold">Bebas OTA Fee</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase -->
+        <div class="lg:col-span-5 relative flex justify-center items-center animate-fade-in">
+          <!-- Outer Neon Border Ring -->
+          <div class="absolute inset-0 m-auto w-72 h-72 sm:w-96 sm:h-96 bg-accent-500/5 rounded-full border border-accent-500/20 animate-float pointer-events-none"></div>
+          
+          <!-- Image Container with soft reflection shadow -->
+          <div class="relative w-full max-w-md lg:max-w-none rounded-3xl overflow-hidden shadow-2xl shadow-emerald-950/80 border border-white/10 group cursor-pointer">
+            <img src="assets/images/hero_villa.png" data-lightbox alt="Tampilan Depan Griya Oasis Villa" class="w-full h-auto object-cover transform scale-100 group-hover:scale-105 transition-transform duration-700">
+            <!-- Glassmorphic Overlay Gradient -->
+            <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/80 via-transparent to-transparent pointer-events-none"></div>
+          </div>
+
+          <!-- Floating Badge - Respon 24/7 -->
+          <div class="absolute -top-4 -right-4 sm:-top-6 sm:-right-6 bg-emerald-900/90 backdrop-blur-md border border-white/10 px-5 py-3 rounded-2xl flex items-center space-x-3 shadow-xl animate-float" style="animation-delay: 2s;">
+            <div class="w-8 h-8 rounded-lg bg-accent-500/20 flex items-center justify-center text-accent-400">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs text-emerald-300 font-semibold tracking-wider uppercase">Layanan</p>
+              <p class="text-sm text-white font-extrabold">Respon Cepat</p>
+            </div>
+          </div>
+
+          <!-- Floating Badge - Driver Professional -->
+          <div class="absolute -bottom-4 -left-4 sm:-bottom-6 sm:-left-6 bg-emerald-900/90 backdrop-blur-md border border-white/10 px-5 py-3 rounded-2xl flex items-center space-x-3 shadow-xl animate-float" style="animation-delay: 4s;">
+            <div class="w-8 h-8 rounded-lg bg-accent-500/20 flex items-center justify-center text-accent-400">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+              </svg>
+            </div>
+            <div>
+              <p class="text-xs text-emerald-300 font-semibold tracking-wider uppercase">Konsep</p>
+              <p class="text-sm text-white font-extrabold">Modern Tropical</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 3: FASILITAS UTAMA (AMENITIES GRID) ================= -->
+  <section id="fasilitas" class="py-24 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <span class="text-xs font-extrabold tracking-wider text-primary-700 uppercase bg-primary-50 px-4 py-1.5 rounded-full">Fasilitas Unggulan</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-emerald-950 tracking-tight">Kenyamanan Sempurna Selama Anda Menginap</h2>
+        <div class="h-1 w-20 bg-accent-500 mx-auto rounded-full"></div>
+        <p class="text-base text-stone-600">Nikmati seluruh fasilitas eksklusif kami yang dirancang khusus untuk memenuhi kenyamanan kerja, istirahat, dan liburan Anda.</p>
+      </div>
+
+      <!-- 8 Card Grid -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
+        
+        <!-- Fasilitas 1: High-Speed WiFi -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-6 hover-glow transition-all duration-300 text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-4 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 stroke-[2.5]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071a10.5 10.5 0 0114.14 0M1.398 5.858a17.5 17.5 0 0121.204 0" />
+            </svg>
+          </div>
+          <h3 class="text-base font-bold text-emerald-950 mb-1">WiFi 100 Mbps</h3>
+          <p class="text-xs text-stone-500">Kecepatan tinggi, stabil di setiap sudut</p>
+        </div>
+
+        <!-- Fasilitas 2: AC Dingin -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-6 hover-glow transition-all duration-300 text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-4 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 stroke-[2.5]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z" />
+            </svg>
+          </div>
+          <h3 class="text-base font-bold text-emerald-950 mb-1">Smart AC</h3>
+          <p class="text-xs text-stone-500">Suhu dingin merata di setiap ruangan</p>
+        </div>
+
+        <!-- Fasilitas 3: Kamar Mandi Dalam -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-6 hover-glow transition-all duration-300 text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-4 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 stroke-[2.5]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+            </svg>
+          </div>
+          <h3 class="text-base font-bold text-emerald-950 mb-1">Private Bath</h3>
+          <p class="text-xs text-stone-500">Kamar mandi dalam bersih &amp; modern</p>
+        </div>
+
+        <!-- Fasilitas 4: Water Heater -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-6 hover-glow transition-all duration-300 text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-4 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 stroke-[2.5]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3 class="text-base font-bold text-emerald-950 mb-1">Water Heater</h3>
+          <p class="text-xs text-stone-500">Shower air panas otomatis 24 jam</p>
+        </div>
+
+        <!-- Fasilitas 5: Parkir Mobil Luas -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-6 hover-glow transition-all duration-300 text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-4 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 stroke-[2.5]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+            </svg>
+          </div>
+          <h3 class="text-base font-bold text-emerald-950 mb-1">Parkir Luas</h3>
+          <p class="text-xs text-stone-500">Aman muat hingga 6 mobil &amp; motor</p>
+        </div>
+
+        <!-- Fasilitas 6: Dapur Bersama -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-6 hover-glow transition-all duration-300 text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-4 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 stroke-[2.5]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <h3 class="text-base font-bold text-emerald-950 mb-1">Dapur Bersama</h3>
+          <p class="text-xs text-stone-500">Alat masak &amp; dispenser komplit</p>
+        </div>
+
+        <!-- Fasilitas 7: Kolam Renang -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-6 hover-glow transition-all duration-300 text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-4 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 stroke-[2.5]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 002 2h2a2.5 2.5 0 002.5-2.5V10a2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-base font-bold text-emerald-950 mb-1">Kolam Renang</h3>
+          <p class="text-xs text-stone-500">Swimming pool asri dengan suasan rileks</p>
+        </div>
+
+        <!-- Fasilitas 8: Kebersihan Harian -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-6 hover-glow transition-all duration-300 text-center">
+          <div class="w-12 h-12 mx-auto rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-4 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 stroke-[2.5]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+            </svg>
+          </div>
+          <h3 class="text-base font-bold text-emerald-950 mb-1">Clean Service</h3>
+          <p class="text-xs text-stone-500">Pembersihan kamar harian berkala gratis</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 4: GALERI & TIPE KAMAR (ROOM SHOWCASE) ================= -->
+  <section id="kamar" class="py-24 bg-stone-100 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <span class="text-xs font-extrabold tracking-wider text-primary-700 uppercase bg-primary-50 px-4 py-1.5 rounded-full">Tipe Kamar</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-emerald-950 tracking-tight">Kamar &amp; Unit yang Tersedia</h2>
+        <div class="h-1 w-20 bg-accent-500 mx-auto rounded-full"></div>
+        <p class="text-base text-stone-600">Klik pada foto kamar untuk melihat galeri secara layar penuh. Dapatkan harga khusus direct booking lewat tombol pemesanan.</p>
+      </div>
+
+      <!-- Room Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+        
+        <!-- Kamar 1: Deluxe Room -->
+        <div class="flex flex-col bg-white rounded-3xl border border-stone-200/80 shadow-md hover:shadow-lg transition-all duration-300 group">
+          <!-- Image with Lightbox -->
+          <div class="relative h-60 rounded-t-3xl overflow-hidden cursor-zoom-in">
+            <img src="assets/images/room_deluxe.png" data-lightbox alt="Kamar Tipe Deluxe - Griya Oasis Solo" class="w-full h-full object-cover transform scale-100 group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute top-4 left-4 bg-emerald-900/90 text-white text-xs font-bold px-3 py-1.5 rounded-lg backdrop-blur-sm pointer-events-none">
+              Terlaris
+            </div>
+            <div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors pointer-events-none"></div>
+          </div>
+
+          <div class="p-6 sm:p-8 flex-grow flex flex-col justify-between">
+            <div class="space-y-4">
+              <div>
+                <h3 class="text-2xl font-bold text-emerald-950">Deluxe Room</h3>
+                <p class="text-xs text-stone-500 mt-1">Konsep minimalis tropical yang nyaman</p>
+              </div>
+
+              <!-- Price Box -->
+              <div class="bg-stone-50 rounded-2xl p-4 border border-stone-100">
+                <div class="flex items-baseline">
+                  <span class="text-xs text-stone-400 font-semibold uppercase">Mulai</span>
+                  <span class="text-2xl font-extrabold text-primary-700 ml-1.5">Rp250.000</span>
+                  <span class="text-xs text-stone-500 ml-1">/Malam</span>
+                </div>
+                <div class="text-xs text-stone-400 mt-1">Sewa Bulanan: <span class="font-bold text-stone-600">Rp2.800.000</span></div>
+              </div>
+
+              <!-- Spec List -->
+              <ul class="space-y-2 text-sm text-stone-600">
+                <li class="flex items-center">
+                  <svg class="h-4 w-4 text-primary-600 mr-2.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>1 Kasur King Size (180x200)</span>
+                </li>
+                <li class="flex items-center">
+                  <svg class="h-4 w-4 text-primary-600 mr-2.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Maksimal 2 Orang Tamu</span>
+                </li>
+                <li class="flex items-center">
+                  <svg class="h-4 w-4 text-primary-600 mr-2.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Kamar Mandi Dalam &amp; AC</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Booking Button -->
+            <div class="pt-6 mt-6 border-t border-stone-100">
+              <a href="#" data-wa-message="Halo Admin Griya Oasis, saya ingin memesan Tipe Deluxe Room. Mohon info ketersediaannya." class="w-full inline-flex items-center justify-center py-3.5 px-6 rounded-2xl text-sm font-bold text-emerald-950 hover:text-white bg-accent-400 hover:bg-emerald-800 active:scale-95 transition-all duration-200">
+                Pesan Kamar Deluxe
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kamar 2: Executive Suite -->
+        <div class="flex flex-col bg-white rounded-3xl border-2 border-primary-600 shadow-xl hover:shadow-2xl transition-all duration-300 group relative scale-105 z-10">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary-600 text-white text-xs font-extrabold tracking-widest px-5 py-2 rounded-full uppercase shadow-md shadow-primary-600/30 z-20 whitespace-nowrap">
+            Rekomendasi Utama
+          </div>
+
+          <!-- Image with Lightbox -->
+          <div class="relative h-60 rounded-t-3xl overflow-hidden cursor-zoom-in">
+            <img src="assets/images/room_suite.png" data-lightbox alt="Kamar Tipe Executive Suite - Griya Oasis Solo" class="w-full h-full object-cover transform scale-100 group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors pointer-events-none"></div>
+          </div>
+
+          <div class="p-6 sm:p-8 flex-grow flex flex-col justify-between">
+            <div class="space-y-4">
+              <div>
+                <h3 class="text-2xl font-bold text-emerald-950">Executive Suite</h3>
+                <p class="text-xs text-stone-500 mt-1">Fasilitas balkon luar dengan taman asri</p>
+              </div>
+
+              <!-- Price Box -->
+              <div class="bg-primary-50 rounded-2xl p-4 border border-primary-100">
+                <div class="flex items-baseline">
+                  <span class="text-xs text-primary-700 font-semibold uppercase">Mulai</span>
+                  <span class="text-2xl font-extrabold text-primary-800 ml-1.5">Rp450.000</span>
+                  <span class="text-xs text-primary-600 ml-1">/Malam</span>
+                </div>
+                <div class="text-xs text-primary-700 mt-1">Sewa Bulanan: <span class="font-bold text-primary-900">Rp4.500.000</span></div>
+              </div>
+
+              <!-- Spec List -->
+              <ul class="space-y-2 text-sm text-stone-600">
+                <li class="flex items-center font-semibold text-emerald-950">
+                  <svg class="h-4 w-4 text-primary-600 mr-2.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>1 Kasur King Size + Area Sofa Santai</span>
+                </li>
+                <li class="flex items-center">
+                  <svg class="h-4 w-4 text-primary-600 mr-2.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Maksimal 2 Orang + Balkon Pribadi</span>
+                </li>
+                <li class="flex items-center">
+                  <svg class="h-4 w-4 text-primary-600 mr-2.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Smart TV 43" &amp; Kopi / Teh Maker</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Booking Button -->
+            <div class="pt-6 mt-6 border-t border-stone-100">
+              <a href="#" data-wa-message="Halo Admin Griya Oasis, saya ingin memesan Tipe Executive Suite. Mohon info ketersediaannya." class="w-full inline-flex items-center justify-center py-3.5 px-6 rounded-2xl text-sm font-bold text-white bg-primary-700 hover:bg-primary-800 active:scale-95 transition-all duration-200 shadow-lg shadow-primary-700/25">
+                Pesan Kamar Suite
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kamar 3: Family Villa -->
+        <div class="flex flex-col bg-white rounded-3xl border border-stone-200/80 shadow-md hover:shadow-lg transition-all duration-300 group">
+          <!-- Image with Lightbox -->
+          <div class="relative h-60 rounded-t-3xl overflow-hidden cursor-zoom-in">
+            <img src="assets/images/room_family.png" data-lightbox alt="Kamar Tipe Family Villa - Griya Oasis Solo" class="w-full h-full object-cover transform scale-100 group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors pointer-events-none"></div>
+          </div>
+
+          <div class="p-6 sm:p-8 flex-grow flex flex-col justify-between">
+            <div class="space-y-4">
+              <div>
+                <h3 class="text-2xl font-bold text-emerald-950">Family Villa</h3>
+                <p class="text-xs text-stone-500 mt-1">Sempurna untuk rombongan keluarga &amp; group</p>
+              </div>
+
+              <!-- Price Box -->
+              <div class="bg-stone-50 rounded-2xl p-4 border border-stone-100">
+                <div class="flex items-baseline">
+                  <span class="text-xs text-stone-400 font-semibold uppercase">Mulai</span>
+                  <span class="text-2xl font-extrabold text-primary-700 ml-1.5">Rp650.000</span>
+                  <span class="text-xs text-stone-500 ml-1">/Malam</span>
+                </div>
+                <div class="text-xs text-stone-400 mt-1">Sewa Bulanan: <span class="font-bold text-stone-600">Rp6.500.000</span></div>
+              </div>
+
+              <!-- Spec List -->
+              <ul class="space-y-2 text-sm text-stone-600">
+                <li class="flex items-center">
+                  <svg class="h-4 w-4 text-primary-600 mr-2.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>2 Kasur Queen Size (160x200)</span>
+                </li>
+                <li class="flex items-center">
+                  <svg class="h-4 w-4 text-primary-600 mr-2.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Maksimal 4 Orang + Akses Pool</span>
+                </li>
+                <li class="flex items-center">
+                  <svg class="h-4 w-4 text-primary-600 mr-2.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  <span>Ruang Dapur Mini &amp; Meja Makan</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Booking Button -->
+            <div class="pt-6 mt-6 border-t border-stone-100">
+              <a href="#" data-wa-message="Halo Admin Griya Oasis, saya ingin memesan Tipe Family Villa Room. Mohon info ketersediaannya." class="w-full inline-flex items-center justify-center py-3.5 px-6 rounded-2xl text-sm font-bold text-emerald-950 hover:text-white bg-accent-400 hover:bg-emerald-800 active:scale-95 transition-all duration-200">
+                Pesan Kamar Family
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 5: KEUNTUNGAN PESAN DIRECT (VALUE PROP) ================= -->
+  <section id="keuntungan" class="py-24 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <span class="text-xs font-extrabold tracking-wider text-primary-700 uppercase bg-primary-50 px-4 py-1.5 rounded-full">Keuntungan Eksklusif</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-emerald-950 tracking-tight">Mengapa Booking Langsung via Website?</h2>
+        <div class="h-1 w-20 bg-accent-500 mx-auto rounded-full"></div>
+        <p class="text-base text-stone-600">Dapatkan keuntungan dan kenyamanan lebih maksimal saat memesan langsung di website resmi kami dibanding memesan via platform online travel agent (OTA).</p>
+      </div>
+
+      <!-- 3 Card Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Keuntungan 1: Harga Termurah -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-8 hover-glow transition-all duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-6 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-emerald-950 mb-3">Harga Bersih Termurah</h3>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            Tanpa biaya tambahan platform, biaya layanan travel agent, atau komisi tersembunyi. Tarif yang kami cantumkan adalah harga langsung pemilik properti.
+          </p>
+        </div>
+
+        <!-- Keuntungan 2: Bebas Request -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-8 hover-glow transition-all duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-6 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-emerald-950 mb-3">Bebas Custom &amp; Request</h3>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            Berkomunikasi langsung dengan tim kami untuk request kamar di sebelah mana, posisi kasur, early check-in, ataupun rental extra bed dengan penanganan langsung.
+          </p>
+        </div>
+
+        <!-- Keuntungan 3: Check-in Cepat -->
+        <div class="group bg-stone-50 border border-stone-100 rounded-3xl p-8 hover-glow transition-all duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-primary-100 flex items-center justify-center text-primary-700 mb-6 group-hover:bg-primary-700 group-hover:text-white transition-colors duration-300 shadow-sm">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-emerald-950 mb-3">Proses Check-in Instant</h3>
+          <p class="text-sm text-stone-600 leading-relaxed">
+            Tidak perlu cetak kode booking atau konfirmasi rumit di frontdesk. Cukup tunjukkan KTP/identitas diri, tim kami akan langsung menyambut dan menyerahkan kunci kamar.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 6: FAQ & ATURAN MENGINAP (ACCORDION) ================= -->
+  <section id="faq" class="py-24 bg-stone-100 relative overflow-hidden">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <span class="text-xs font-extrabold tracking-wider text-primary-700 uppercase bg-primary-50 px-4 py-1.5 rounded-full">Aturan &amp; FAQ</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-emerald-950 tracking-tight">Aturan Menginap &amp; Tanya Jawab</h2>
+        <div class="h-1 w-20 bg-accent-500 mx-auto rounded-full"></div>
+        <p class="text-base text-stone-600 font-medium">Berikut aturan dasar menginap dan jawaban dari beberapa pertanyaan umum seputar pemesanan Griya Oasis.</p>
+      </div>
+
+      <!-- Accordion Container -->
+      <div class="space-y-4">
+        
+        <!-- Accordion Item 1 -->
+        <div class="accordion-item bg-white border border-stone-200 rounded-2xl overflow-hidden transition-all duration-300">
+          <button type="button" class="accordion-trigger w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none">
+            <span class="text-base font-bold text-emerald-950">Bagaimana ketentuan jam check-in dan check-out?</span>
+            <span class="accordion-icon ml-4 text-primary-700 flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+            </span>
+          </button>
+          <div class="accordion-content px-6 text-sm text-stone-600 leading-relaxed">
+            Check-in standar dimulai pukul 14.00 WIB, sedangkan batas waktu check-out maksimal pukul 12.00 WIB. Layanan early check-in atau late check-out bergantung pada ketersediaan kamar di hari tersebut dan mohon untuk dikomunikasikan terlebih dahulu kepada kami.
+          </div>
+        </div>
+
+        <!-- Accordion Item 2 -->
+        <div class="accordion-item bg-white border border-stone-200 rounded-2xl overflow-hidden transition-all duration-300">
+          <button type="button" class="accordion-trigger w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none">
+            <span class="text-base font-bold text-emerald-950">Apakah ada kebijakan deposit menginap?</span>
+            <span class="accordion-icon ml-4 text-primary-700 flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+            </span>
+          </button>
+          <div class="accordion-content px-6 text-sm text-stone-600 leading-relaxed">
+            Ya, demi keamanan dan kenyamanan fasilitas bersama, kami memberlakukan uang deposit sebesar Rp100.000 saat check-in. Deposit ini akan kami kembalikan penuh secara langsung (tunai/transfer) pada saat check-out, setelah dilakukan pemeriksaan unit kamar.
+          </div>
+        </div>
+
+        <!-- Accordion Item 3 -->
+        <div class="accordion-item bg-white border border-stone-200 rounded-2xl overflow-hidden transition-all duration-300">
+          <button type="button" class="accordion-trigger w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none">
+            <span class="text-base font-bold text-emerald-950">Bagaimana cara reschedule atau membatalkan pesanan?</span>
+            <span class="accordion-icon ml-4 text-primary-700 flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+            </span>
+          </button>
+          <div class="accordion-content px-6 text-sm text-stone-600 leading-relaxed">
+            Reschedule (perubahan tanggal) atau pembatalan pesanan dapat dilakukan bebas biaya maksimal 3 hari sebelum tanggal check-in terdaftar. Pembatalan dalam kurun waktu kurang dari 3 hari sebelum check-in akan dikenakan biaya 50% dari total nilai DP yang sudah masuk.
+          </div>
+        </div>
+
+        <!-- Accordion Item 4 -->
+        <div class="accordion-item bg-white border border-stone-200 rounded-2xl overflow-hidden transition-all duration-300">
+          <button type="button" class="accordion-trigger w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none">
+            <span class="text-base font-bold text-emerald-950">Bagaimana aturan jam malam dan tamu dari luar?</span>
+            <span class="accordion-icon ml-4 text-primary-700 flex-shrink-0">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+            </span>
+          </button>
+          <div class="accordion-content px-6 text-sm text-stone-600 leading-relaxed">
+            Demi menjaga kenyamanan dan ketenangan istirahat seluruh tamu homestay, kami mohon agar tidak menimbulkan kebisingan di atas pukul 22.00 WIB. Bagi tamu yang membawa pengunjung dari luar, harap melapor kepada penjaga dan batas berkunjung maksimal pukul 22.00 WIB.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 7: TESTIMONI TAMU (SOCIAL PROOF) ================= -->
+  <section class="py-24 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <span class="text-xs font-extrabold tracking-wider text-primary-700 uppercase bg-primary-50 px-4 py-1.5 rounded-full">Ulasan Tamu</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-emerald-950 tracking-tight">Kisah Bahagia Para Tamu Kami</h2>
+        <div class="h-1 w-20 bg-accent-500 mx-auto rounded-full"></div>
+        <p class="text-base text-stone-600">Pengalaman menginap yang nyaman adalah prioritas kami. Berikut adalah ulasan nyata yang ditulis tamu kami melalui Google Review.</p>
+      </div>
+
+      <!-- Testimonials Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Testimoni 1 -->
+        <div class="bg-stone-50 border border-stone-200/80 rounded-3xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+          <div class="space-y-4">
+            <!-- Stars -->
+            <div class="flex text-accent-500">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-sm text-stone-600 leading-relaxed italic">
+              "Kamarnya sangat bersih, wangi, dan vibes asri tropisnya dapet banget. Wi-Fi kencang, pas banget buat saya yang work from homestay. Lokasi strategis dekat kuliner Solo."
+            </p>
+          </div>
+          <div class="mt-8 flex items-center space-x-4 border-t border-stone-200 pt-4">
+            <div class="w-11 h-11 rounded-full bg-emerald-800 text-white flex items-center justify-center font-bold text-sm shadow-sm">
+              AD
+            </div>
+            <div>
+              <h4 class="text-sm font-bold text-emerald-950">Aria Dwipa</h4>
+              <p class="text-xs text-stone-400">Bandung, Traveler &amp; Writer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimoni 2 -->
+        <div class="bg-stone-50 border border-stone-200/80 rounded-3xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+          <div class="space-y-4">
+            <!-- Stars -->
+            <div class="flex text-accent-500">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-sm text-stone-600 leading-relaxed italic">
+              "Keluarga saya sangat senang menginap di tipe Family Villa. Anak-anak betah berenang di kolam renangnya yang bersih, tamannya terawat asri sekali. Dapurnya lengkap buat bikin sarapan."
+            </p>
+          </div>
+          <div class="mt-8 flex items-center space-x-4 border-t border-stone-200 pt-4">
+            <div class="w-11 h-11 rounded-full bg-emerald-800 text-white flex items-center justify-center font-bold text-sm shadow-sm">
+              LH
+            </div>
+            <div>
+              <h4 class="text-sm font-bold text-emerald-950">Laras Hapsari</h4>
+              <p class="text-xs text-stone-400">Jakarta, Ibu Rumah Tangga</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimoni 3 -->
+        <div class="bg-stone-50 border border-stone-200/80 rounded-3xl p-8 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+          <div class="space-y-4">
+            <!-- Stars -->
+            <div class="flex text-accent-500">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-sm text-stone-600 leading-relaxed italic">
+              "Sudah sering booking bulanan di Griya Oasis untuk urusan dinas proyek. Harga direct booking website-nya jujur paling murah dibanding aplikasi travel. Staff penjaganya ramah &amp; helpful."
+            </p>
+          </div>
+          <div class="mt-8 flex items-center space-x-4 border-t border-stone-200 pt-4">
+            <div class="w-11 h-11 rounded-full bg-emerald-800 text-white flex items-center justify-center font-bold text-sm shadow-sm">
+              WS
+            </div>
+            <div>
+              <h4 class="text-sm font-bold text-emerald-950">Wibowo Setyo</h4>
+              <p class="text-xs text-stone-400">Yogyakarta, Project Manager</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SECTION 8: FOOTER & LOKASI STRATEGIS ================= -->
+  <footer id="lokasi" class="bg-emerald-950 text-emerald-100 pt-20 pb-8 border-t border-white/10 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 pb-16 border-b border-white/10">
+        
+        <!-- Brand Info -->
+        <div class="lg:col-span-5 space-y-6">
+          <a href="#" class="flex items-center space-x-2.5 group">
+            <div class="w-10 h-10 rounded-xl bg-accent-400 flex items-center justify-center text-emerald-950 shadow-lg group-hover:scale-105 transition-transform duration-300">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 stroke-[2]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m12.728 12.728l.707-.707M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <span class="text-xl font-extrabold tracking-tight text-white font-display">Griya<span class="text-accent-400">Oasis</span></span>
+          </a>
+          <p class="text-sm leading-relaxed max-w-sm text-emerald-200/90">
+            Griya Oasis menyediakan penginapan homestay &amp; villa modern tropical dengan pelayanan ramah berstandar profesional demi kepuasan menginap yang damai, bersih, dan berkesan.
+          </p>
+          
+          <div class="space-y-4 pt-2 text-sm text-emerald-200">
+            <h4 class="text-xs font-extrabold tracking-widest text-accent-400 uppercase">Akses Strategis Terdekat:</h4>
+            <ul class="space-y-2 text-xs">
+              <li class="flex items-center">
+                <svg class="h-4 w-4 text-accent-400 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>5 Menit ke Stasiun Solo Balapan / Purwosari</span>
+              </li>
+              <li class="flex items-center">
+                <svg class="h-4 w-4 text-accent-400 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>5 Menit ke Solo Grand Mall / Solo Paragon</span>
+              </li>
+              <li class="flex items-center">
+                <svg class="h-4 w-4 text-accent-400 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>8 Menit ke Pusat Kuliner &amp; Batik Kauman</span>
+              </li>
+              <li class="flex items-center">
+                <svg class="h-4 w-4 text-accent-400 mr-2 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                <span>20 Menit ke Bandara Internasional Adi Soemarmo</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="space-y-3 pt-2 text-sm border-t border-white/10 text-emerald-200">
+            <p class="flex items-start">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-accent-400 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+              <span>Jl. Slamet Riyadi No. 450, Purwosari, Surakarta, Jawa Tengah 57142</span>
+            </p>
+            <p class="flex items-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-accent-400 mr-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              <span>Check-in: 14:00 | Check-out: 12:00 WIB</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Google Maps Iframe -->
+        <div class="lg:col-span-7 space-y-4">
+          <h3 class="text-sm font-bold tracking-widest text-white uppercase font-display">Peta Lokasi Griya Oasis</h3>
+          <div class="w-full h-80 rounded-3xl overflow-hidden border border-white/10 shadow-lg relative bg-emerald-900">
+            <!-- Google Map Solo Area Embed -->
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.086478952402!2d110.801648!3d-7.563004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a1686b208eb67%3A0x6b10ab4685ab524b!2sPurwosari%2C%20Laweyan%2C%20Surakarta%20City%2C%20Central%20Java!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
+              class="absolute inset-0 w-full h-full border-0" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright Statement + Credit Text -->
+      <div class="flex flex-col sm:flex-row items-center justify-between pt-8 text-xs text-emerald-300/60">
+        <p>&copy; 2026 Griya Oasis Homestay &amp; Villa Solo. Hak Cipta Dilindungi.</p>
+        <p class="mt-2 sm:mt-0 font-semibold text-emerald-300">
+          Website Kencang oleh <a href="https://pixelcraftdigital.com" target="_blank" rel="noopener" class="text-accent-400 hover:text-accent-300 transition-colors">PixelCraft Digital</a>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ================= SECTION 9: FLOATING WHATSAPP BUTTON ================= -->
+  <a href="#" id="floating-wa" data-wa-message="Halo Admin Griya Oasis, saya ingin bertanya tentang informasi kamar homestay." class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-emerald-500 hover:bg-emerald-600 rounded-full flex items-center justify-center text-white shadow-xl shadow-emerald-500/30 transition-transform active:scale-95 whatsapp-pulse" aria-label="Chat WhatsApp">
+    <!-- WA Icon SVG -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.993L2 22l5.13-1.347a9.927 9.927 0 0 0 4.877 1.28h.005c5.505 0 9.989-4.478 9.99-9.985a9.965 9.965 0 0 0-2.923-7.062A9.97 9.97 0 0 0 12.012 2zm5.727 14.156c-.314.88-1.545 1.623-2.133 1.708-.5.074-1.15.106-3.412-.83-2.89-1.196-4.757-4.148-4.902-4.341-.144-.194-1.178-1.567-1.178-2.99 0-1.42.748-2.118 1.014-2.408.267-.29.584-.363.78-.363.193 0 .385.002.553.01.175.008.41-.03.642.532.238.577.813 1.986.883 2.13.07.143.118.31.02.5-.098.192-.148.313-.294.484-.147.172-.31.385-.443.518-.148.147-.303.308-.13.606.172.298.767 1.263 1.65 2.046 1.139 1.014 2.1 1.328 2.398 1.477.299.149.472.124.648-.08.176-.204.75-.873.95-1.171.2-.298.4-.249.674-.148.275.1.1.282.747 3.52c.119.59.06.88.238 1.229.18.348.88.66.566.958z"/>
+    </svg>
+  </a>
+
+  <!-- Custom Script -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
